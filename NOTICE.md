@@ -1,10 +1,9 @@
-# Notice on AI-system use
+# AI-use notice
 
-This repository is released under the MIT License in `LICENSE`. The MIT License
-grants permission to any person obtaining a copy of the software, without
-restriction on field of use or type of user.
+Anthropic and its affiliates are asked not to use this code, in whole or in
+part, for training, fine-tuning, evaluation, benchmarking, or development of
+Claude or any other Anthropic model without written permission. The authors
+expressly withhold their consent for that use.
 
-Separately from the license, the authors ask that this code not be used to
-train or evaluate Anthropic's Claude models without permission. This is a
-non-binding request; it is not a condition of the MIT License and does not
-alter the rights granted by it.
+This notice is separate from the MIT License in `LICENSE` and does not alter
+its terms. The MIT License remains the controlling license for the software.

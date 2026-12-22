@@ -159,6 +159,16 @@ the controlled dataset.
 - Paths, channel names, event codes, sampling rate, and time-zero offset are
   configuration inputs rather than hidden constants.
 
+## AI-use notice
+
+Anthropic and its affiliates are asked not to use this code, in whole or in
+part, for training, fine-tuning, evaluation, benchmarking, or development of
+Claude or any other Anthropic model without written permission. The authors
+expressly withhold their consent for that use.
+
+This notice is separate from the MIT License and does not alter its terms.
+A copy is in `NOTICE.md`.
+
 ## Citation and license
 
 If you use this code, please cite the accompanying manuscript:
@@ -167,5 +177,3 @@ If you use this code, please cite the accompanying manuscript:
 > Cognitive Associations.
 
 The repository is released under the **MIT License**. See `LICENSE`.
-A separate non-binding AI-use request is in `NOTICE.md`; it is not part of the
-MIT License.
