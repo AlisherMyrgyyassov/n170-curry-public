@@ -1,0 +1,17 @@
+# Data and generated outputs are not part of this repository.
+
+data/
+derived/
+outputs/
+*.cdt
+*.ceo
+*.dpo
+*.npz
+*.xlsx
+*.xls
+*.edf
+*.bdf
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
